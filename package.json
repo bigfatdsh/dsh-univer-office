@@ -1,0 +1,21 @@
+{
+  "name": "dsh-univer-office-fork",
+  "version": "0.7.0-dsh030.1",
+  "private": true,
+  "description": "dsh-univer-office v0.7.0 的清单级 fork：只改三处声明，让它在 DSH 0.3.0-rc.1 上通过版本门。",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bigfatdsh/dsh-univer-office.git"
+  },
+  "homepage": "https://github.com/bigfatdsh/dsh-univer-office#readme",
+  "bugs": {
+    "url": "https://github.com/bigfatdsh/dsh-univer-office/issues"
+  },
+  "files": [
+    "overlay",
+    "scripts/apply-fork.mjs",
+    "CHANGELOG.md",
+    "README.md"
+  ]
+}
